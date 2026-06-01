@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courtify — About</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="branding">
+            <a class="logo" href="index.html">Courtify</a>
+            <span class="tagline">The culture of the game.</span>
+        </div>
+        <nav class="primary-nav">
+            <a href="index.html">Home</a>
+            <a href="basketball.html">Basketball</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="clothes.html">Clothes</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <button id="buyBtn" onclick="showCart()">My Cart</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero" style="background-image: url('https://i.pinimg.com/1200x/5e/5e/fb/5e5efbfac989d77ada4e8f03388c89ae.jpg');">
+            <div class="hero-copy">
+                <span class="eyebrow">About Courtify</span>
+                <h1>Built by basketball fans, for basketball players.</h1>
+                <p>Courtify started as a small team of players and designers who wanted better access to the best basketball gear, courtwear, and customer service in Kosovo.</p>
+            </div>
+            <div class="hero-highlights">
+                <article class="highlight-card">
+                    <h3>Local roots</h3>
+                    <p>Based in Prishtina, we deliver fast to every basketball community.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Player-first fit</h3>
+                    <p>We test every product with athletes before it lands in our shop.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>24/7 support</h3>
+                    <p>Real help from people who know the game and the gear.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="section-heading">
+                <span>Our Mission</span>
+                <h2>Help every player feel confident on and off the court.</h2>
+            </div>
+            <div class="about-company">
+                <p>Courtify exists to bring premium basketball equipment and apparel to players who want dependable performance and authentic style. We believe quality should be easy to find, backed by expert advice and fast shipping.</p>
+                <p>We handpick products from trusted brands, then test and style them for everyday athletes. That means if it reaches your cart, it already passed our standards for comfort, durability, and court-ready design.</p>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="section-heading">
+                <span>What customers say</span>
+                <h2>Five-star feedback from our community.</h2>
+            </div>
+            <div class="products">
+                <article class="product-card">
+                    <div class="product-copy">
+                        <h3>“Best basketball shop I’ve used.”</h3>
+                        <p>“Courtify made it easy to find the right shoes and jersey. Delivery was fast and the gear feels premium.”</p>
+                        <strong>★★★★★</strong>
+                        <span>— Arben, Guard</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-copy">
+                        <h3>“Great service and true knowledge.”</h3>
+                        <p>“The team helped me choose the perfect ball and shorts. I trust Courtify for every new season.”</p>
+                        <strong>★★★★★</strong>
+                        <span>— Luljeta, Forward</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-copy">
+                        <h3>“Amazing courtside style.”</h3>
+                        <p>“Everything arrived in perfect condition and the apparel looks great in practice and off the court.”</p>
+                        <strong>★★★★★</strong>
+                        <span>— Ervin, Center</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-copy">
+                        <h3>“Five stars for speed and quality.”</h3>
+                        <p>“I ordered a hoodie and shorts, and the fit was exactly like the description. A solid shop for players.”</p>
+                        <strong>★★★★★</strong>
+                        <span>— Klara, Guard</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="logo" href="index.html">Courtify</a>
+            <p>Gear that celebrates basketball lifestyle and performance.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h3>Shop</h3>
+                <a href="basketball.html">Basketballs</a>
+                <a href="shoes.html">Shoes</a>
+                <a href="clothes.html">Clothes</a>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <a href="about.html">About</a>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>Prishtina, Kosovo</p>
+            <p>support@courtify.com</p>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p id="cartTotal"></p>
+            <button onclick="confirmPurchase()">Confirm Purchase</button>
+            <button onclick="closeModal()">Continue Shopping</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

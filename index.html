@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courtify — Basketball Gear & Apparel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="branding">
+            <a class="logo" href="index.html">Courtify</a>
+            <span class="tagline">Elevate your game.</span>
+        </div>
+        <nav class="primary-nav">
+            <a href="index.html">Home</a>
+            <a href="basketball.html">Basketball</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="clothes.html">Clothes</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <button id="buyBtn" onclick="showCart()">My Cart</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow">Court-ready gear</span>
+                <h1>Shop premium basketball equipment built for champions.</h1>
+                <p>From elite basketballs to high-performance court shoes, Courtify gives you the gear, style, and support needed to perform at your best.</p>
+                <div class="hero-actions">
+                    <button onclick="window.location.href='basketball.html'">Shop Basketballs</button>
+                    <button onclick="window.location.href='shoes.html'">Shop Shoes</button>
+                    <button onclick="window.location.href='clothes.html'">Shop Clothes</button>
+                </div>
+            </div>
+            <div class="hero-highlights">
+                <article class="highlight-card">
+                    <h3>Premium quality</h3>
+                    <p>Gear curated from the top basketball brands.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Fast shipping</h3>
+                    <p>Delivered quickly to your door anywhere in Kosovo.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Secure checkout</h3>
+                    <p>Safe payments backed by trusted support.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="quick-stats">
+            <div class="stat">
+                <strong>12K+</strong>
+                <span>Players served</span>
+            </div>
+            <div class="stat">
+                <strong>350+</strong>
+                <span>Top-rated products</span>
+            </div>
+            <div class="stat">
+                <strong>4.9/5</strong>
+                <span>Customer reviews</span>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="section-heading">
+                <span>Featured</span>
+                <h2>Best sellers in basketball gear</h2>
+            </div>
+            <div class="products">
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/09/80/79/098079b33bb9f4dae6b397956f531640.jpg" alt="Premium Basketballs">
+                    <div class="product-copy">
+                        <h3>Premium Leather Basketball</h3>
+                        <p>Official size and weight for the ideal game experience indoors and outdoors.</p>
+                        <button onclick="window.location.href='basketball.html'">Shop Now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/26/c2/44/26c244efba7715fc05508deca2931b6e.jpg" alt="Basketball Shoes">
+                    <div class="product-copy">
+                        <h3>Performance Court Shoes</h3>
+                        <p>Responsive cushioning, traction, and support for every fast break and cut.</p>
+                        <button onclick="window.location.href='shoes.html'">Shop Now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/aa/8c/34/aa8c346e457ba5b386e6f887326145e6.jpg" alt="Basketball Jersey">
+                    <div class="product-copy">
+                        <h3>Team Jerseys</h3>
+                        <p>Show your colors with premium jerseys built for performance and style.</p>
+                        <button onclick="window.location.href='clothes.html'">Shop Now</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-company">
+            <div class="section-heading">
+                <span>About Us</span>
+                <h2>Built by basketball fans, for basketball fans.</h2>
+            </div>
+            <p>Courtify brings together premium basketball equipment, apparel, and accessories in one place. We help athletes of every skill level find the right gear to perform, stay comfortable, and look good on and off the court.</p>
+            <p>Based in Prishtina, Kosovo, Courtify supports local players with fast shipping, expert guidance, and reliable customer service.</p>
+        </section>
+
+        <section class="newsletter">
+            <div>
+                <span>Stay in the game</span>
+                <h2>Sign up for exclusive releases and promotions.</h2>
+            </div>
+            <form>
+                <input type="email" placeholder="Enter your email" aria-label="Email address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="logo" href="index.html">Courtify</a>
+            <p>Your destination for premium basketball equipment and apparel.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h3>Shop</h3>
+                <a href="basketball.html">Basketballs</a>
+                <a href="shoes.html">Shoes</a>
+                <a href="clothes.html">Clothes</a>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <a href="about.html">About</a>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>Prishtina, Kosovo</p>
+            <p>support@courtify.com</p>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p id="cartTotal"></p>
+            <button onclick="confirmPurchase()">Confirm Purchase</button>
+            <button onclick="closeModal()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

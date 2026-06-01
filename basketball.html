@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courtify — Basketball</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="branding">
+            <a class="logo" href="index.html">Courtify</a>
+            <span class="tagline">Hardwood essentials.</span>
+        </div>
+        <nav class="primary-nav">
+            <a href="index.html">Home</a>
+            <a href="basketball.html">Basketball</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="clothes.html">Clothes</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <button id="buyBtn" onclick="showCart()">My Cart</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero" style="background-image: url('https://i.pinimg.com/1200x/d9/8e/41/d98e41abe02cb84c649e568849d82ef8.jpg');">
+            <div class="hero-copy">
+                <span class="eyebrow">Court Game</span>
+                <h1>Premium basketballs for practice and play.</h1>
+                <p>Choose from the best-performing basketballs designed for indoor courts, outdoor courts, and championship-level competition.</p>
+            </div>
+            <div class="hero-highlights">
+                <article class="highlight-card">
+                    <h3>Pro-grade feel</h3>
+                    <p>Trusted by players at every level.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Indoor/outdoor</h3>
+                    <p>Built to last on any court surface.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Fast shipping</h3>
+                    <p>Delivered quickly across Kosovo.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="section-heading">
+                <span>Basketballs</span>
+                <h2>Shop 10 top-rated court balls</h2>
+            </div>
+            <div class="products">
+                <div class="product">
+                    <img src="https://www.prodirectsport.com/cdn/shop/files/285039_main.jpg?v=1774359204&width=800" alt="Wilson NBA Basketball">
+                    <input type="checkbox" id="ball1" data-price="50">
+                    <label for="ball1">Wilson NBA Authentic Series Basketball - <span class="price">$50</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://thefoschini.vtexassets.com/arquivos/ids/220250960-300-400/fcff5f7f-4e2c-4ac5-8aac-a4ea85adce03.png?v=638925821043670000" alt="Spalding NBA Basketball">
+                    <input type="checkbox" id="ball2" data-price="40">
+                    <label for="ball2">Spalding NBA Zi/O Basketball - <span class="price">$40</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/1200x/cf/14/3a/cf143a61fb83aa8494b6e5447d411454.jpg" alt="Nike Elite Basketball">
+                    <input type="checkbox" id="ball3" data-price="45">
+                    <label for="ball3">Nike Elite Championship Basketball - <span class="price">$45</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/1200x/82/4b/ab/824bab6172dea7d5300c89f7287177e5.jpg" alt="Molten Basketball">
+                    <input type="checkbox" id="ball4" data-price="35">
+                    <label for="ball4">Molten Indoor/Outdoor Basketball - <span class="price">$35</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/1200x/48/53/a8/4853a8af54f57d787d74aaa8bb3dc618.jpg" alt="Wilson Evolution Basketball">
+                    <input type="checkbox" id="ball5" data-price="52">
+                    <label for="ball5">Wilson Evolution Game Basketball - <span class="price">$52</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/1200x/14/59/27/145927106be643fe0ccd8b63c23b961b.jpg" alt="Spalding TF-1000 Basketball">
+                    <input type="checkbox" id="ball6" data-price="55">
+                    <label for="ball6">Spalding TF-1000 Zato Basketball - <span class="price">$55</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/1200x/11/89/97/118997cd4c18822ac6863ffeb7a54c93.jpg" alt="Nike Precision Basketball">
+                    <input type="checkbox" id="ball7" data-price="38">
+                    <label for="ball7">Nike Precision 4 Basketball - <span class="price">$38</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/736x/37/98/0b/37980b913c983097576187feab043274.jpg" alt="Molten GG7X Basketball">
+                    <input type="checkbox" id="ball8" data-price="60">
+                    <label for="ball8">Molten GG7X Game Basketball - <span class="price">$60</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/736x/00/87/44/0087444eae7915c42d95d193164cc22c.jpg" alt="Rawlings Pro Leather Basketball">
+                    <input type="checkbox" id="ball9" data-price="47">
+                    <label for="ball9">Jordan Basketball - <span class="price">$47</span></label>
+                </div>
+                <div class="product">
+                    <img src="https://i.pinimg.com/736x/b6/c1/21/b6c12115118010a478ab09c5aca2f2f3.jpg" alt="Under Armour 3X Basketball">
+                    <input type="checkbox" id="ball10" data-price="48">
+                    <label for="ball10">Under Armour 3X Basketball - <span class="price">$48</span></label>
+                </div>
+            </div>
+        </section>
+        <section class="page-description">
+            <h2>About Our Basketballs</h2>
+            <p>At Courtify, we offer a curated selection of high-quality basketballs designed for players of all levels. Whether you're practicing in the driveway, playing pickup games, or competing at the professional level, our basketballs provide the perfect balance of grip, durability, and performance. Crafted from premium materials, these balls ensure consistent bounce and control, helping you elevate your game.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="logo" href="index.html">Courtify</a>
+            <p>Basketball gear built for performance and style.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h3>Shop</h3>
+                <a href="basketball.html">Basketballs</a>
+                <a href="shoes.html">Shoes</a>
+                <a href="clothes.html">Clothes</a>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <a href="about.html">About</a>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>Prishtina, Kosovo</p>
+            <p>support@courtify.com</p>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p id="cartTotal"></p>
+            <button onclick="confirmPurchase()">Confirm Purchase</button>
+            <button onclick="closeModal()">Continue Shopping</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

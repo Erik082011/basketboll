@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courtify — Basketball Clothes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="branding">
+            <a class="logo" href="index.html">Courtify</a>
+            <span class="tagline">Style built for the court.</span>
+        </div>
+        <nav class="primary-nav">
+            <a href="index.html">Home</a>
+            <a href="basketball.html">Basketball</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="clothes.html">Clothes</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <button id="buyBtn" onclick="showCart()">My Cart</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: url('https://i.pinimg.com/1200x/df/83/83/df8383f21154fb1bf497d7c664c7dcc7.jpg');">
+            <div class="hero-copy">
+                <span class="eyebrow">Courtwear</span>
+                <h1>Basketball apparel that moves with you.</h1>
+                <p>Find jerseys, shorts, warm-up layers, and training apparel designed for performance and style.</p>
+            </div>
+            <div class="hero-highlights">
+                <article class="highlight-card">
+                    <h3>Street-ready fit</h3>
+                    <p>Comfortable cuts for on-court energy and off-court style.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Breathable fabrics</h3>
+                    <p>Lightweight materials that keep you cool through every session.</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Team-ready</h3>
+                    <p>Jerseys, shorts and hoodies for training, game day, and daily wear.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="section-heading">
+                <span>Apparel</span>
+                <h2>Top basketball clothes for courtside style</h2>
+            </div>
+            <div class="products">
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/d9/d7/20/d9d720649e51cd7e6508727df396e8c3.jpg" alt="Basketball jersey">
+                    <div class="product-copy">
+                        <h3>Pro Team Jersey</h3>
+                        <p>Lightweight mesh fabric built for fast-paced play and everyday wear.</p>
+                        <input type="checkbox" id="clothes1" data-price="35">
+                        <label for="clothes1">Add to cart — $35</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/e4/fe/db/e4fedbbeaa10fe7bfb528ebabd8ad02c.jpg" alt="Basketball shorts">
+                    <div class="product-copy">
+                        <h3>Peak Performance Shorts</h3>
+                        <p>Quick-dry material with a relaxed fit for maximum movement.</p>
+                        <input type="checkbox" id="clothes2" data-price="28">
+                        <label for="clothes2">Add to cart — $28</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/b6/31/7a/b6317a6cdc6ba8dafe9d90519260f974.jpg" alt="Basketball warm-up suit">
+                    <div class="product-copy">
+                        <h3>Warm-Up Set</h3>
+                        <p>Stretch-ready layers that feel soft, breathable, and ready for game day.</p>
+                        <input type="checkbox" id="clothes3" data-price="65">
+                        <label for="clothes3">Add to cart — $65</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/95/81/fa/9581fade8d2f8512d897376b54d6bc0a.jpg" alt="Basketball hoodie">
+                    <div class="product-copy">
+                        <h3>Court Hoodie</h3>
+                        <p>Soft, durable hoodie for warm-ups, recovery days, and streetwear looks.</p>
+                        <input type="checkbox" id="clothes4" data-price="55">
+                        <label for="clothes4">Add to cart — $55</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/de/47/fb/de47fb562786367e6ce5bda0f3837f55.jpg" alt="Basketball warm-up pants">
+                    <div class="product-copy">
+                        <h3>Warm-Up Pants</h3>
+                        <p>Flexible sweatpants for practice, travel, and pre-game comfort.</p>
+                        <input type="checkbox" id="clothes5" data-price="42">
+                        <label for="clothes5">Add to cart — $42</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/39/08/3d/39083d9d153839c523b7c8065dbbb339.jpg" alt="Basketball tank top">
+                    <div class="product-copy">
+                        <h3>Training Tank</h3>
+                        <p>Breathable tank with sweat-wicking fabric for intense court sessions.</p>
+                        <input type="checkbox" id="clothes6" data-price="22">
+                        <label for="clothes6">Add to cart — $22</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/53/02/1c/53021cd5bdb322af59b1783d2d600575.jpg" alt="Basketball compression shirt">
+                    <div class="product-copy">
+                        <h3>Compression Layer</h3>
+                        <p>Supportive base layer for better recovery and enhanced performance.</p>
+                        <input type="checkbox" id="clothes7" data-price="30">
+                        <label for="clothes7">Add to cart — $30</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/f2/26/54/f22654973b1ab6014d9f5527916b771c.jpg" alt="Basketball crew sweatshirt">
+                    <div class="product-copy">
+                        <h3>Court Crew Sweatshirt</h3>
+                        <p>Premium fleece crewneck for warmth before and after games.</p>
+                        <input type="checkbox" id="clothes8" data-price="50">
+                        <label for="clothes8">Add to cart — $50</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/736x/3b/65/8e/3b658e13ffa244212ef01de9e10ec9b9.jpg" alt="Basketball warm-up jacket">
+                    <div class="product-copy">
+                        <h3>Warm-Up Jacket</h3>
+                        <p>Lightweight sports jacket with breathable panels for quick transitions.</p>
+                        <input type="checkbox" id="clothes9" data-price="48">
+                        <label for="clothes9">Add to cart — $48</label>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://i.pinimg.com/1200x/d9/a8/2e/d9a82e20186be00986c2c5d961946a3e.jpg" alt="Basketball ankle socks">
+                    <div class="product-copy">
+                        <h3>Performance Socks</h3>
+                        <p>Cushioned socks designed to keep your feet dry and supported through every drill.</p>
+                        <input type="checkbox" id="clothes10" data-price="15">
+                        <label for="clothes10">Add to cart — $15</label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="page-description">
+            <h2>Clothes made for the court</h2>
+            <p>At Courtify, our apparel collection is built to support every move. From lightweight jerseys and shorts to cozy hoodies and warm-up sets, we choose materials that keep you comfortable, cool, and ready for action.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="logo" href="index.html">Courtify</a>
+            <p>Basketball apparel and gear for players who want to look and feel their best.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h3>Shop</h3>
+                <a href="basketball.html">Basketballs</a>
+                <a href="shoes.html">Shoes</a>
+                <a href="clothes.html">Clothes</a>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <a href="about.html">About</a>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>Prishtina, Kosovo</p>
+            <p>support@courtify.com</p>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p id="cartTotal"></p>
+            <button onclick="confirmPurchase()">Confirm Purchase</button>
+            <button onclick="closeModal()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
